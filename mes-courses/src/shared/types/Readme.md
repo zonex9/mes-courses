@@ -1,0 +1,7 @@
+- le dossier types contient :
+ - les types utilisés par plusieurs fonctionnalités.
+ -  les finhiers principaux: 
+  - api.types.ts	Réponses API, erreurs
+  - common.types.ts	Types génériques partagés
+  - pagination.types.ts	Pagination
+  - navigation.types.ts	Types de navigation si nécessaires

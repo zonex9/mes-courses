@@ -1,0 +1,5 @@
+- Module tabs :
+    -   contient les écrans accessibles par les onglets.
+    -   Ils sont accessibles sous forme icones cliquables et permettant de naviguer entre les différentes pages.
+    - TabNavigator.tsx : configure les onglets et leur navigation.
+    -exemple :![alt text](image.png)

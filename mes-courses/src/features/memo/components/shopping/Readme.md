@@ -1,0 +1,5 @@
+- composant réutilisable, mais lié spécifiquement à la fonctionnalité des courses
+- contient les composants spécifiques à mon application (exemple: aux courses)
+- Tu peux utiliser ProductItem.tsx dans :
+-   ShoppingListScreen.tsx
+-   HomeScreen.tsx (pour afficher les derniers produits).

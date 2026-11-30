@@ -1,0 +1,5 @@
+- le dossier types sert à :
+ - définir la structure de données dans l'application React Native
+ - pour chaque fichier, on définit les paramètres et les types de données
+ - exemples : 
+  - user.types.ts, product.types.ts, order.types.ts, cart.types.ts, navigation.types.ts

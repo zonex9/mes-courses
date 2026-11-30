@@ -1,0 +1,3 @@
+- le module hooks contient:
+ - les fonctions React personnalisées qui permettent de gérer les états et les comportements de ton application.
+ - le fichier commence par use, exemple: useProductList.tsx

@@ -1,0 +1,12 @@
+- le module Store contient:
+ - stores Zustand qui gèrent les états globaux de ton application.
+ - il évite de devoir transmettre les données manuellement d'un composant à un autre.
+ - Avec Zustand, les différents écrans peuvent accéder directement au même état.
+ - le store global contient les données partagées par toute l’application, tandis que le store d’un module contient les données utilisées uniquement par ce module.
+ - exemples : Thème de l'application (clair/sombre)., Langue sélectionnée, préférence utilisateur, état général de l'application
+ - il est différent de dossier stores qui existent dans chaque module dans feature qui contient:
+    - Les états propres à chaque fonctionnalité, qui restent dans features/.
+ - les fichiers principaux :
+  - appStore.ts :	État global de l'application : initialisation, chargement global
+  - settingsStore.ts :	Préférences utilisateur : thème, langue, paramètres
+  - index.ts :	Centralisation des exports des stores

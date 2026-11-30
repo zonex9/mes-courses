@@ -1,0 +1,5 @@
+- composants communs : 
+ - réutilisables dans plusieurs parties de l'application
+ - composants génériques réutilisables dans toute l'application.
+- contrairement à shopping, qui ne sont spécifiques à la liste des courses
+- si tu peux réutiliser un bouton dans 5 écrans différents, il a sa place dans components/common,exemple : Header.tsx : en-tête.

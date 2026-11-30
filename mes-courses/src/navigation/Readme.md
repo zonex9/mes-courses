@@ -1,0 +1,5 @@
+- le module navigation sert à :
+ - gérer le déplacement de l'utilisateur entre les différents écran de l'application React Native
+ - il permet de passer d'une page à une autre lorsque l'utilisateur clique sur un bouton ou un onglet.
+ - exemple :  L'utilisateur ouvre l'application => Il arrive sur la page d'accueil => Il clique sur « Mes courses » => Il clique sur « Profil » => il arrive à son profil.
+ - architecture: ![alt text](image.png)

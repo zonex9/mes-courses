@@ -1,0 +1,4 @@
+- le dossier screens contoe,t :
+ - tous les écrans (pages) de ton application React Native.
+ - chaque fichier .tsx de dossier contient une page complète de l'application
+ - exemples: RegisterScreen.tsx, HomeScreen.tsx, ShoppingListScreen.tsx

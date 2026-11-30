@@ -1,0 +1,8 @@
+- module components:
+ - contient les élements graphiques réutilisables
+ - un composant est un élément graphique que tu peux réutiliser dans plusieurs pages.
+    - exemples : 
+    - CategorySection.tsx : Affiche Fruits & légumes, Boulangerie...
+    - AddButtom.tsx: Bouton Ajouter
+    - ShoppingTabBar.tsx: Barre de navigation en bas, si nécessaire
+    - Header.tsx: Affiche Mon Panier et Ma liste

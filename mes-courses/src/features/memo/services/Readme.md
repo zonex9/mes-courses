@@ -1,0 +1,7 @@
+- le module services gère la communication entre API et base de données
+- exemples:
+    - Communication avec API et base de données (exemple : API de framework Express Node.JS)
+    - Ajouter un produit dans une base de données.
+    - Récupérer les produits depuis une API.
+    - Connecter un utilisateur à son compte.
+    - Exemples : productService.ts, authService.ts, shoppingListService.ts

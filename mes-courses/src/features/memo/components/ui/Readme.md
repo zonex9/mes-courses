@@ -1,0 +1,11 @@
+- composants générés ou génériques
+- contient les composants qui servent à construire visuellement l'interface.
+- contient les briques graphiques élementaire de mon interface
+- ces composants sont indépendants de la logique métier de ton application.
+- exemples :
+    - ThemedText.tsx	Afficher un texte avec un style prédéfini
+    - Imaginons que tu souhaites afficher un texte : <ThemedText>Ma liste de courses</ThemedText>
+    - Tu peux réutiliser ce composant dans :
+    - La page d'accueil.
+    - La page de profil.
+    - La page de liste de courses.

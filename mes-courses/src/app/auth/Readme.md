@@ -1,0 +1,4 @@
+- Module auth :
+    -   ensemnble de groupement de route (authentification, inscription)
+    -   la connexion se fait avec une vraise bdd (exemple: Firebase) à l'inverse des autres modules qui utilisent AsynStorage (storage local sur télephone)
+    -   sert de navigation entre les routes

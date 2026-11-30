@@ -1,0 +1,1 @@
+- contient les constantes de l'application

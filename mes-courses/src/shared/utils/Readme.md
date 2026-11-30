@@ -1,0 +1,7 @@
+- le dossier utils sert à :
+ - stocker des fonctions utilitaires réutilisables dans différentes parties de ton application React Native.
+ - ces fonctions ne font que des calculs et envoient les resultats aux différents parties de l'applications
+ - exemple : imaginons que tu veux afficher le prix de producit partout dans l'application
+    - dans l'écran d'accueil, la liste des produits, le panier, le récapitulatif de la commande
+    - au lieu de répéter le code, tu créer une fonction dans le utils
+    - exemple: formatPrice.ts, formatDate.ts, calculateDiscount.ts
